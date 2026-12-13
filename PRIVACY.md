@@ -14,9 +14,9 @@ The app uses these fields to compare release plans, identify uses of the same ag
 
 ## Jira and Rovo
 
-Loading the demo or requesting a demo project can create a Jira project with you as project lead. RightsRadar sends your account ID to Jira for this purpose. Project access follows Jira settings. Connecting an existing project lets the app read project information using your Jira permissions.
+The current release uses your Jira permissions to list available projects, connect an existing project and read upcoming version dates on request. If you link a version, the app saves its ID, name, project and release date with your release. Earlier versions could create a demo project with you as the lead. Those projects remain in Jira.
 
-When you request review tasks, RightsRadar sends action descriptions, release details, markets, dates and costs to Jira. People with access to those issues may see that information. The app retrieves issue status and the assignee’s display name from Jira for review tracking. It does not save display names in the release library.
+When you request review tasks, RightsRadar sends action descriptions, release details, markets, dates, costs and a generated tracking label to Jira. RightsRadar can search for that label to recover an interrupted request. People with access to those issues may see that information. The app retrieves issue status and the assignee’s display name from Jira for review tracking. It does not save display names in the release library.
 
 If you use the RightsRadar agent, Atlassian Rovo processes your prompts and relevant release data, calculations or Jira review details. Rovo conversations are subject to Atlassian’s settings and policies. The agent can request creation of review tasks for the saved plan after confirmation.
 
