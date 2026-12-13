@@ -4,11 +4,15 @@ RightsRadar helps distribution teams check which parts of a film, series or trai
 
 ## Five-minute test
 
-1. A Jira Cloud administrator opens the installation link supplied by the app owner, chooses Jira on a test site and approves the requested access.
-2. Open **Apps**, choose **RightsRadar** and select **Load demo data**. Four fictional titles appear in your personal library.
-3. In **Release settings**, choose an existing test project or enter its key. Select **Connect project**. Use a project where you can read and create tasks without extra required fields.
-4. Open **Resolution plan** for **The Last Ferry**. Compare $14,000 for four separate edits with $8,000 for a song renewal and a footage replacement. Both options keep Germany and France.
-5. Choose **Create Jira review tasks**. This creates two real tasks in the connected project. Issue viewers can see terms, agreement references and estimates. Expand each review and choose **Open issue**. Expect two $4,000 tasks. Check for MUSIC-17 on the song review.
+For the agent, use the Rovo-enabled Codegeist site recommended in the [event updates](https://codegeist2026.devpost.com/updates). If you need a demo site, sign in with the Forge CLI and run `forge site provision`. [Atlassian’s setup guide](https://developer.atlassian.com/platform/forge/provision-a-demo-development-site/) explains how to get the site address. Use the supplied production link to install the app. The Jira walkthrough below also works without chat.
+
+1. A Jira Cloud administrator opens the installation link, chooses **Get app**, selects the test site and chooses **Install**.
+2. In Jira, open **Apps** and choose **RightsRadar**. Collapse the sidebar if it covers the page. Choose **Load demo data** to add four fictional titles to your own library.
+3. In **Release settings**, choose an existing test project or enter its key. Select **Connect project**. You need permission to read and create tasks without extra required fields. On an empty site, first create a test space in Jira. We verified the flow with a restricted blank service space.
+4. Open **Resolution plan** for **The Last Ferry**. Four edits cost $14,000. One song renewal and one footage replacement cost $8,000 and retain both markets.
+5. Choose **Create Jira review tasks**. This writes two real issues visible to project members, including relevant terms, references and costs. Expand the reviews and open the two $4,000 issues. Check MUSIC-17 on the song review and follow the link back to RightsRadar.
+
+Refresh to check the same work. Keep the library if you repeat the demo. Deleting it disconnects old reviews and creating the same plan again can duplicate work.
 
 ## Other examples and options
 
