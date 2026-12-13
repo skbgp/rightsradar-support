@@ -2,15 +2,19 @@
 
 RightsRadar helps distribution teams check which parts of a film, series or trailer need attention before launch. It compares the cost of changing the edit, negotiating a licence, waiting for a new window or skipping an optional market. Estimates use whole US dollars.
 
-## Get started
+## Five-minute test
 
-1. A Jira Cloud administrator can install RightsRadar using the Forge installation link supplied by the app owner. Review the permission request and choose Jira on the intended site.
-2. In Jira, open **Apps** and select **RightsRadar**. Each user has a separate release library.
-3. Choose **Load demo data** to try four fictional releases. You can explore the entire library without creating a Jira project.
-4. In **Release settings**, choose an existing test project or enter its key. Select **Connect project**. Use a project where you can read and create tasks with no extra required fields. To import an upcoming release date, choose **Find versions**, select a dated Jira version, review the shifted end date and save. New tasks link to the version through Fix versions. A proposed delay is a task for the release owner. RightsRadar never edits a Jira version.
-5. Use **Releases** to preview another title. Select **Make active** to use it with Jira or Rovo. Save your edits before switching.
+1. A Jira Cloud administrator opens the installation link supplied by the app owner, chooses Jira on a test site and approves the requested access.
+2. Open **Apps**, choose **RightsRadar** and select **Load demo data**. Four fictional titles appear in your personal library.
+3. In **Release settings**, choose an existing test project or enter its key. Select **Connect project**. Use a project where you can read and create tasks without extra required fields.
+4. Open **Resolution plan** for **The Last Ferry**. Compare $14,000 for four separate edits with $8,000 for a song renewal and a footage replacement. Both options keep Germany and France.
+5. Choose **Create Jira review tasks**. This creates two real tasks in the connected project. Issue viewers can see terms, agreement references and estimates. Expand each review and choose **Open issue**. Expect two $4,000 tasks. Check for MUSIC-17 on the song review.
 
-## A two-minute walkthrough
+## Other examples and options
+
+Use **Releases** to preview a different title. Select **Make active** to use it with Jira or Rovo. Save your edits before switching.
+
+To import an upcoming release date, choose **Find versions** in **Release settings**, select a dated Jira version, check the shifted end date and save. New tasks link to the version through Fix versions. A proposed delay is a task for the release owner. RightsRadar never edits a Jira version.
 
 Open **The Last Ferry**. In **Dependencies**, select a country to see why the two licences exclude it. The four flagged uses share two assets. In **Resolution plan**, check what happens if you pay for one fix per asset. The plan costs $8,000 and keeps both countries. Four separate edits across those same markets cost $14,000. In **Dependencies**, find the MUSIC-17 agreement to see the other production that uses it.
 
@@ -18,11 +22,21 @@ Open **Above the Ice**. In **Overview**, compare March 1 ($8,200) with March 15 
 
 All planning and Jira review steps work without chat. To test the agent, use a Jira Cloud site with Rovo enabled. An organization admin can check **AI and Rovo** then **Access** in Atlassian Administration on Standard, Premium or Enterprise. Confirm Jira is allowed and open Rovo Chat. See [Atlassian’s access guide](https://support.atlassian.com/organization-administration/docs/manage-rovo-access/). Then save a release and select **Ask RightsRadar**. Try “Which rights need attention if we delay the launch by 14 days?” Simulations leave the saved record unchanged.
 
-**Create Jira review tasks** writes to the connected project. Confirm the project and proposed costs first. Large plans group actions into up to 20 issues. Check Jira for the review ID after a timeout. A retry can recover a matching issue. Wait two minutes before trying again if there is no match. An empty search after that delay can create a new issue, so check first. A title change alone keeps existing reviews. On confirmation, the app labels and comments on replaced reviews when permitted. If Jira disallows these edits, check the earlier reviews manually. When a review is done, record its reference, then update the licence dates or markets from the signed terms. Completing a Jira issue never grants rights.
+## Jira review history
+
+Large plans group actions into up to 20 issues. Each confirmation handles up to eight reviews, including changes to older issues. If a batch stops early, check what remains and confirm again. Completed reviews with recorded evidence are left alone.
+
+The app checks saved keys in Jira before reporting reuse. A missing issue can also mean restricted access. Ask the project admin to verify the deletion. Only then expand the missing review in **Resolution plan**, confirm the deletion and choose **Replace**. The replacement gets its own review ID. The previous evidence stays in the history.
+
+ Check Jira for the review ID after a timeout. A retry can recover a matching issue. Wait two minutes before trying again if there is no match. An empty search after that delay can create a new issue, so check first. A title change alone keeps existing reviews. On confirmation, the app labels and comments on replaced reviews when permitted. If Jira disallows these edits, check the earlier reviews manually. When a review is done, record its reference, then update the licence dates or markets from the signed terms. Completing a Jira issue never grants rights.
 
 ## Enter your own scenario
 
 Use **New release** to set dates, channels and markets. Select **Required** for any market that has to stay. Add records in **Rights registry** or use its CSV example. Use consistent country and channel names. A blank cost means a quote is missing. Enter zero only for a free option, or mark a fix unavailable. Under each licence, choose the channels where the asset actually appears. In CSV, platforms means licensed channels and usedOn lists the actual channels, separated by a vertical bar. Omit usedOn or leave it blank to check all release channels. One renewal price covers the affected uses of a record regardless of market count. Edits cost the listed amount per flagged country and channel. The shared offer comparison uses an amount you enter.
+
+## Delete a release library
+
+On a saved active title, go to **Release settings**, expand **Delete my release library** and read the confirmation. This permanently replaces your saved and archived releases, licence entries and project connection with the original four demos. Jira issues, Rovo conversations and separate review records remain. The new library will not reconnect old approvals. Check the project before creating more tasks.
 
 ## Support
 
